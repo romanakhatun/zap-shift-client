@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #5b6a2e; /* rgba(91, 106, 46, 1) */
+  --color-primary-content: #caeb66;
+  --color-secondary: #03373d;
+  --color-secondary-content: #c3dfe2;
+  --color-base-100: #dadada; /* rgba(218, 218, 218, 1) */
+  --color-base-200: #cbd5e1;
+  --color-base-300: #606060; /* rgba(96, 96, 96, 1) */
+  --color-base-content: #303030;
+  --color-neutral: #1f1f1f; /* rgba(31, 31, 31, 1) */
+}
+
+body {
+  background-color: #dadada;
+  font-family: "Urbanist", sans-serif;
+}
+
+.drawer-side > .drawer-overlay {
+  background-color: rgba(255, 255, 255);
+}
+
+/* Common Style */
+@layer components {
+  .section-heading {
+    @apply text-[32px] font-extrabold text-secondary;
+  }
+}
